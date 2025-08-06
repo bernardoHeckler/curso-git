@@ -49,3 +49,11 @@ git remote add origin https://github.com/bernardoHeckler/curso-git.git
 git branch -M main
 
 git push -u origin main
+
+git switch -c AddItem
+
+git push --all
+
+git merge -m "Merge da Branch AddItem a Branch Main - Adicionando um item ao menu" AddItem
+
+git pull
